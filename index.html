@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>A Star for Two — Ruchi &amp; Prabhat</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Persistent background layers -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div id="nebula" aria-hidden="true"></div>
+
+  <!-- Chapter Progress Navigation -->
+  <nav id="chapter-nav" aria-label="Story chapters">
+    <button class="nav-dot active" data-target="ch1" aria-label="Intro: Ruchi and Prabhat" data-label="Prologue"></button>
+    <button class="nav-dot" data-target="ch2" aria-label="Chapter 2: 25 November 2002" data-label="25 Nov 2002"></button>
+    <button class="nav-dot" data-target="ch3" aria-label="Chapter 3: 27 November 2002" data-label="27 Nov 2002"></button>
+    <button class="nav-dot" data-target="ch4" aria-label="Chapter 4: 28 March 2022" data-label="28 Mar 2022"></button>
+    <button class="nav-dot" data-target="ch5" aria-label="Chapter 5: The Eternal Star" data-label="Sirius"></button>
+    <button class="nav-dot" data-target="ch6" aria-label="Chapter 6: Final Wish from Rohant" data-label="Rohant's Wish"></button>
+  </nav>
+
+  <!-- ===== CHAPTER 1 — Intro ===== -->
+  <section id="ch1" class="chapter active" aria-labelledby="ch1-title">
+    <div class="glass-card center-card fade-children">
+      <p class="overline">A Celestial Dedication</p>
+      <h1 id="ch1-title">Ruchi <span class="amp">&amp;</span> Prabhat</h1>
+      <p class="tagline">Two hearts. One universe.</p>
+      <div class="divider"></div>
+      <button id="btn-begin" class="btn-gold">Begin the Journey</button>
+    </div>
+  </section>
+
+  <!-- ===== CHAPTER 2 — Ruchi's Origin ===== -->
+  <section id="ch2" class="chapter" aria-labelledby="ch2-title">
+    <canvas class="sky-canvas" aria-label="Interactive night sky map for 25 November 2002"></canvas>
+    <div class="map-controls" aria-label="Sky map controls">
+      <button class="map-btn" data-action="zoom-in" title="Zoom in" aria-label="Zoom in">+</button>
+      <button class="map-btn" data-action="zoom-out" title="Zoom out" aria-label="Zoom out">&minus;</button>
+      <button class="map-btn" data-action="reset" title="Reset sky view" aria-label="Reset view">&#x27F2;</button>
+      <span class="map-hint">Drag to pan &middot; Scroll to zoom</span>
+    </div>
+    <div class="glass-card side-card fade-children">
+      <p class="chapter-label">Chapter II &middot; Ruchi&rsquo;s Origin</p>
+      <h2 id="ch2-title">The Night She Arrived</h2>
+      <p class="date">25 November 2002</p>
+      <p class="body-text">On this night, the Moon glowed as a waning gibbous at Leo&rsquo;s gateway, uniting the Lion&rsquo;s radiant courage with Cancer&rsquo;s warmth as the sky began paving <em>Ruchi&rsquo;s</em> road toward Prabhat.</p>
+
+      <div class="constellation-tabs" role="tablist" aria-label="Constellation meanings for 25 November 2002">
+        <button class="con-chip active" data-con="Leo" type="button">Leo</button>
+        <button class="con-chip" data-con="Cancer" type="button">Cancer</button>
+        <button class="con-chip" data-con="UrsaMajor" type="button">Ursa Major</button>
+        <button class="con-chip" data-con="Virgo" type="button">Virgo</button>
+      </div>
+      <div class="lore-box" aria-live="polite">
+        <p class="lore-title">Leo &middot; The Lion</p>
+        <p class="lore-meaning"><strong>Represents:</strong> Fearless warmth, generosity, and radiant spirit. <strong>Their road:</strong> Blessed Ruchi&rsquo;s arrival with quiet strength&mdash;the light destined to brighten both their worlds.</p>
+      </div>
+
+      <p class="astro-data">&#x263E; Waning Gibbous (70%) &middot; Leo</p>
+      <button class="btn-gold btn-next" data-next="ch3">Continue</button>
+    </div>
+  </section>
+
+  <!-- ===== CHAPTER 3 — Prabhat's Origin ===== -->
+  <section id="ch3" class="chapter" aria-labelledby="ch3-title">
+    <canvas class="sky-canvas" aria-label="Interactive night sky map for 27 November 2002"></canvas>
+    <div class="map-controls" aria-label="Sky map controls">
+      <button class="map-btn" data-action="zoom-in" title="Zoom in" aria-label="Zoom in">+</button>
+      <button class="map-btn" data-action="zoom-out" title="Zoom out" aria-label="Zoom out">&minus;</button>
+      <button class="map-btn" data-action="reset" title="Reset sky view" aria-label="Reset view">&#x27F2;</button>
+      <span class="map-hint">Drag to pan &middot; Scroll to zoom</span>
+    </div>
+    <div class="glass-card side-card fade-children">
+      <p class="chapter-label">Chapter III &middot; Prabhat&rsquo;s Origin</p>
+      <h2 id="ch3-title">Two Days Later</h2>
+      <p class="date">27 November 2002</p>
+      <p class="body-text">Two days later, the Last Quarter Moon drifted beneath Leo&rsquo;s heart toward Virgo&mdash;bridging Ruchi&rsquo;s fire with calm devotion as the heavens aligned <em>Prabhat&rsquo;s</em> path to hers.</p>
+
+      <div class="constellation-tabs" role="tablist" aria-label="Constellation meanings for 27 November 2002">
+        <button class="con-chip active" data-con="Leo" type="button">Leo</button>
+        <button class="con-chip" data-con="Virgo" type="button">Virgo</button>
+        <button class="con-chip" data-con="Cancer" type="button">Cancer</button>
+        <button class="con-chip" data-con="UrsaMajor" type="button">Ursa Major</button>
+      </div>
+      <div class="lore-box" aria-live="polite">
+        <p class="lore-title">Leo &middot; The Lion&rsquo;s Heart</p>
+        <p class="lore-meaning"><strong>Represents:</strong> Steady resolve and wholehearted devotion. <strong>Their road:</strong> Born beneath the exact arc Ruchi entered under, Prabhat carried the calm strength to meet her warmth.</p>
+      </div>
+
+      <p class="astro-data">&#x263E; Last Quarter (50%) &middot; Leo &rarr; Virgo</p>
+      <button class="btn-gold btn-next" data-next="ch4">Continue</button>
+    </div>
+  </section>
+
+  <!-- ===== CHAPTER 4 — The Proposal ===== -->
+  <section id="ch4" class="chapter" aria-labelledby="ch4-title">
+    <canvas class="sky-canvas" aria-label="Interactive night sky map for 28 March 2022 over Pune, India"></canvas>
+    <div id="ch4-moon-pill" class="moon-medallion" aria-label="Moon phase on 28 March 2022">
+      <canvas id="moon-inset-canvas" width="44" height="44" aria-hidden="true"></canvas>
+      <div class="moon-medallion-text">
+        <span class="moon-medallion-title">28 Mar Moon &middot; 16% Waning Crescent</span>
+        <span class="moon-medallion-sub">In Capricornus (below Pune horizon at 19:00)</span>
+      </div>
+      <button id="btn-locate-moon" class="btn-ghost btn-tiny" type="button">Locate &#x2197;</button>
+    </div>
+    <div class="map-controls" aria-label="Sky map controls">
+      <button class="map-btn" data-action="zoom-in" title="Zoom in" aria-label="Zoom in">+</button>
+      <button class="map-btn" data-action="zoom-out" title="Zoom out" aria-label="Zoom out">&minus;</button>
+      <button class="map-btn" data-action="reset" title="Reset sky view" aria-label="Reset view">&#x27F2;</button>
+      <span class="map-hint">Drag to pan &middot; Scroll to zoom</span>
+    </div>
+    <div class="glass-card side-card fade-children">
+      <p class="chapter-label">Chapter IV &middot; The Proposal</p>
+      <h2 id="ch4-title">Written in the Stars</h2>
+      <p class="date">28 March 2022 &middot; 19:00 IST</p>
+      <p class="body-text">Over Pune, Orion stood fearless in the west while Canis Major followed faithfully beside him&mdash;turning twenty years of guiding stars into one lifelong vow beneath a quiet Waning Crescent Moon.</p>
+
+      <div class="constellation-tabs" role="tablist" aria-label="Constellation meanings for 28 March 2022">
+        <button class="con-chip active" data-con="Orion" type="button">Orion</button>
+        <button class="con-chip" data-con="CanisMajor" type="button">Canis Major</button>
+        <button class="con-chip" data-con="Taurus" type="button">Taurus &amp; Gemini</button>
+        <button class="con-chip" data-con="Capricornus" type="button">Capricornus &#x263E;</button>
+      </div>
+      <div class="lore-box" aria-live="polite">
+        <p class="lore-title">Orion &middot; The Guardian</p>
+        <p class="lore-meaning"><strong>Represents:</strong> Courage, protection, and unwavering resolve. <strong>Their road:</strong> Standing watch over Pune at 19:00 IST, Orion marked the night Ruchi &amp; Prabhat chose forever.</p>
+      </div>
+
+      <p class="astro-data">18.6231&deg; N, 73.8158&deg; E &middot; Pune, India &middot; &#x263E; 16%</p>
+      <button class="btn-gold btn-next" data-next="ch5">Reveal Your Star</button>
+    </div>
+  </section>
+
+  <!-- ===== CHAPTER 5 — The Eternal Star ===== -->
+  <section id="ch5" class="chapter" aria-labelledby="ch5-title">
+    <canvas class="sky-canvas" aria-label="Deep space journey from Earth through the Solar System and Milky Way to Sirius"></canvas>
+
+    <!-- Black transition overlay -->
+    <div id="zoom-overlay" role="status" aria-live="polite">
+      <div class="zoom-content">
+        <div class="zoom-stars" aria-hidden="true">&#x2726; &#x2727; &#x2726;</div>
+        <p class="zoom-text">Journeying across the galaxy&hellip;</p>
+      </div>
+    </div>
+
+    <!-- Cosmic flight stage indicator -->
+    <div id="journey-hud" aria-live="polite">
+      <span class="hud-dot" aria-hidden="true"></span>
+      <span id="journey-stage">Leaving Earth</span>
+    </div>
+
+    <!-- Star data card -->
+    <div id="star-card" class="glass-card">
+      <div class="star-icon" aria-hidden="true">&#x2726;</div>
+      <h2 id="ch5-title" class="star-name">SIRIUS</h2>
+      <p class="star-subtitle">&alpha; Canis Majoris &middot; HIP 32349</p>
+
+      <div class="star-data">
+        <div class="data-row">
+          <span class="data-label">Right Ascension</span>
+          <span class="data-value">06h 45m 08.92s</span>
+        </div>
+        <div class="data-row">
+          <span class="data-label">Declination</span>
+          <span class="data-value">&minus;16&deg; 42&prime; 58.02&Prime;</span>
+        </div>
+        <div class="data-row">
+          <span class="data-label">Magnitude</span>
+          <span class="data-value">&minus;1.44</span>
+        </div>
+      </div>
+
+      <div class="dedication">
+        <p>&ldquo;Out of billions of celestial bodies, we chose <strong>Sirius</strong>. It is the absolute brightest star in the night sky. May you prosper and keep shining together, today and always.&rdquo;</p>
+      </div>
+
+      <div class="divider"></div>
+      <p class="dedicated-to">Dedicated to Ruchi &amp; Prabhat</p>
+
+      <div class="card-actions">
+        <button class="btn-gold btn-compact btn-next" data-next="ch6" type="button">A Final Wish</button>
+        <button id="btn-replay" class="btn-ghost" type="button">Replay Journey</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CHAPTER 6 — Final Wish from Rohant ===== -->
+  <section id="ch6" class="chapter" aria-labelledby="ch6-title">
+    <canvas class="finale-canvas" aria-hidden="true"></canvas>
+    <div class="glass-card center-card finale-card fade-children">
+      <p class="overline">A Wish for Always</p>
+      <h2 id="ch6-title" class="finale-heading">A Lifetime of Happiness</h2>
+      <p class="body-text finale-message">May your journey together be filled with endless light, quiet wonder, and a lifetime of happiness that outshines every star in the sky.</p>
+      <div class="divider"></div>
+      <div class="signature-block">
+        <p class="signature-lead">From your beloved &amp; hopefully favorite friend,</p>
+        <p class="signature-name">Rohant</p>
+      </div>
+      <div class="card-actions">
+        <button id="btn-back-sirius" class="btn-ghost" type="button">Revisit Sirius</button>
+        <button id="btn-restart" class="btn-ghost" type="button">Begin Again</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+# Ephemeris binary (only needed if re-running Python data generation)
+de421.bsp
+
+# Python / OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

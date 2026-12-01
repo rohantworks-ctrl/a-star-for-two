@@ -1,0 +1,1834 @@
+{
+  "stars": [
+    {
+      "magnitude": -1.44,
+      "chart_x": 0.3,
+      "chart_y": 0.2,
+      "is_dedicated": true
+    },
+    {
+      "magnitude": 1.5,
+      "chart_x": 0.25,
+      "chart_y": 0.12,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 1.8,
+      "chart_x": 0.35,
+      "chart_y": 0.28,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.0,
+      "chart_x": 0.38,
+      "chart_y": 0.08,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.5,
+      "chart_x": 0.18,
+      "chart_y": 0.25,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.334562084121827,
+      "chart_x": -0.16090632466966054,
+      "chart_y": 0.8263260353232943,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.4794149188027497,
+      "chart_x": 0.4462803727974882,
+      "chart_y": 0.7076615423541496,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.5670665566442263,
+      "chart_x": -0.027791617634665845,
+      "chart_y": -0.26186453341833943,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.282389469879206,
+      "chart_x": -0.054093385997780706,
+      "chart_y": 0.33994128876016116,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.375261459638498,
+      "chart_x": 0.20530264309609247,
+      "chart_y": -0.9502030798259508,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.85118381990295,
+      "chart_x": 0.6471757450865594,
+      "chart_y": 0.5369794253988096,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.616837320575095,
+      "chart_x": -0.702630261796502,
+      "chart_y": 0.44346593389055877,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.0145770448683082,
+      "chart_x": 0.7711622298205755,
+      "chart_y": 0.25770446751608606,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.9567793425174034,
+      "chart_x": -0.13271137072611944,
+      "chart_y": 0.8748028123658406,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.9680481816622595,
+      "chart_x": -0.2525287574703828,
+      "chart_y": -0.27352860594460704,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.106332925933482,
+      "chart_x": -0.3888387379437244,
+      "chart_y": -0.0007589438530945377,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.41236039403579,
+      "chart_x": -0.23197977455161775,
+      "chart_y": -0.8193613533125584,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.108196733036522,
+      "chart_x": -0.43347826274405643,
+      "chart_y": 0.26445752714552595,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.3677335877189787,
+      "chart_x": -0.16324138484793846,
+      "chart_y": 0.3675768137083135,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.022624321175172,
+      "chart_x": -0.6061253881594022,
+      "chart_y": 0.18786538942128544,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.5571523623529764,
+      "chart_x": 0.5677110731155011,
+      "chart_y": -0.10861906594696645,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.0102441991852387,
+      "chart_x": -0.11702087210476841,
+      "chart_y": -0.6390184807079364,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.8061644748308816,
+      "chart_x": 0.6320449227655945,
+      "chart_y": 0.119854894003542,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.1844226265403432,
+      "chart_x": -0.5396021464100476,
+      "chart_y": -0.6460736431038362,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.226350435244861,
+      "chart_x": -0.6783191411196077,
+      "chart_y": 0.2931902762888161,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.096564257385606,
+      "chart_x": 0.5005181875554405,
+      "chart_y": -0.052014613720590755,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.332504679861162,
+      "chart_x": 0.1198442430398708,
+      "chart_y": 0.8690641247741056,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.833102841648687,
+      "chart_x": -0.6861423799507418,
+      "chart_y": -0.5526572463825454,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.3856658878413497,
+      "chart_x": 0.20891310946418695,
+      "chart_y": 0.055722979648258085,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.9317464886106306,
+      "chart_x": -0.21498416723086505,
+      "chart_y": 0.1056455571939719,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.108282592783212,
+      "chart_x": 0.02444299730137283,
+      "chart_y": 0.5837974869866402,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.814295040178605,
+      "chart_x": 0.7997437872596304,
+      "chart_y": -0.23768740984171371,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.275419765379784,
+      "chart_x": 0.3409716065926307,
+      "chart_y": 0.15950409020432826,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.057728370566557,
+      "chart_x": 0.269162388305308,
+      "chart_y": 0.6026833120909699,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.232258305291214,
+      "chart_x": 0.8558762326110821,
+      "chart_y": -0.08152600465092154,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.2995357285562097,
+      "chart_x": 0.09409674108950972,
+      "chart_y": -0.2149794185121194,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.7960774888648863,
+      "chart_x": -0.1858382219854312,
+      "chart_y": 0.9504971217826147,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.7204689020238373,
+      "chart_x": -0.2947151596973791,
+      "chart_y": -0.27098613210608363,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.568689265702461,
+      "chart_x": -0.5876788314647725,
+      "chart_y": 0.04656327127978362,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.578115283708989,
+      "chart_x": -0.2537841817450138,
+      "chart_y": -0.1296078767902806,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.0592923074712126,
+      "chart_x": 0.42474424579481473,
+      "chart_y": -0.13813981152395077,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.782621905959513,
+      "chart_x": -0.6819602212631978,
+      "chart_y": -0.20664947120066468,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.0260164122224453,
+      "chart_x": 0.6450957818924163,
+      "chart_y": 0.6335211012402526,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.327365987296858,
+      "chart_x": 0.23727905197488067,
+      "chart_y": 0.09602376690564444,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.194648480977531,
+      "chart_x": -0.2075707384316026,
+      "chart_y": 0.7077924299687899,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.0712213000504924,
+      "chart_x": 0.025804499904861014,
+      "chart_y": 0.5309996503090847,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.1825354914647224,
+      "chart_x": 0.22900686413598786,
+      "chart_y": -0.7983510961415373,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.4813193984650725,
+      "chart_x": 0.20397717169069662,
+      "chart_y": -0.0990456628686749,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.207349471214204,
+      "chart_x": -0.15656458755717345,
+      "chart_y": 0.11555529474464561,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.2343786127211622,
+      "chart_x": -0.004387628342793216,
+      "chart_y": -0.24598715057538514,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.504335058490065,
+      "chart_x": -0.8908107069502964,
+      "chart_y": 0.02693433126250557,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.598388389252584,
+      "chart_x": -0.25205575850964873,
+      "chart_y": -0.6751629004768556,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.997601657791744,
+      "chart_x": -0.683157819816155,
+      "chart_y": -0.611729390677186,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.729485250548917,
+      "chart_x": -0.01540072741760115,
+      "chart_y": 0.14865302994074028,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.853697507454312,
+      "chart_x": 0.6707937266584889,
+      "chart_y": -0.5985181231355611,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.7104989167380222,
+      "chart_x": 0.4695292780841109,
+      "chart_y": -0.6432895365460096,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.4130802547276025,
+      "chart_x": -0.7704576574134213,
+      "chart_y": 0.45527299430421875,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.3656942195111093,
+      "chart_x": -0.06431630282072362,
+      "chart_y": 0.20456268750572174,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.554299923785127,
+      "chart_x": 0.3351004165287437,
+      "chart_y": 0.3048070265632335,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.681779318806317,
+      "chart_x": -0.4474420612804077,
+      "chart_y": 0.05962659437008755,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.931742198332311,
+      "chart_x": 0.47636721388337555,
+      "chart_y": -0.5424902998946403,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.003006285934841,
+      "chart_x": -0.35618244995715104,
+      "chart_y": -0.28091644241347724,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.275993570301127,
+      "chart_x": -0.6741060758501196,
+      "chart_y": -0.3237748639165822,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.0087807743285357,
+      "chart_x": 0.006395939445960465,
+      "chart_y": -0.4067167516213112,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.527526202418546,
+      "chart_x": -0.17447620698841335,
+      "chart_y": 0.798719090156628,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.1081497068432276,
+      "chart_x": 0.875564583342684,
+      "chart_y": 0.40260083100884325,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.1336282480498836,
+      "chart_x": 0.788482653887553,
+      "chart_y": 0.25235404175345366,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.1625580015010777,
+      "chart_x": -0.44350022270529077,
+      "chart_y": 0.278596454034909,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.442742460043606,
+      "chart_x": 0.28430407907131816,
+      "chart_y": -0.09622941915990182,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.4856930342479755,
+      "chart_x": 0.7671717396609256,
+      "chart_y": 0.010734672983758855,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.8851587610748597,
+      "chart_x": 0.02060303572008502,
+      "chart_y": 0.010439207043459284,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.355415627150207,
+      "chart_x": 0.5448487743805213,
+      "chart_y": 0.739931230231719,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.647026572197196,
+      "chart_x": 0.06794153269326762,
+      "chart_y": 0.08291644096507876,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.7648547377056962,
+      "chart_x": -0.04570951931089112,
+      "chart_y": -0.060060937297613096,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.444096053851185,
+      "chart_x": 0.3612967982090006,
+      "chart_y": 0.11192990772493143,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.3271476505829947,
+      "chart_x": 0.7391804262602513,
+      "chart_y": -0.2419371937734082,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.459341316711418,
+      "chart_x": 0.7348293233120544,
+      "chart_y": 0.5625271707060322,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.190406636241237,
+      "chart_x": 0.2572492425945066,
+      "chart_y": -0.7792997946035249,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.3082822118509787,
+      "chart_x": -0.3205458941640632,
+      "chart_y": 0.21640300557994024,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.04709152206995,
+      "chart_x": -0.4738179053477743,
+      "chart_y": 0.4484895527385133,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.425774714394149,
+      "chart_x": -0.4406062644949798,
+      "chart_y": -0.4096788880150045,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.4896231188322084,
+      "chart_x": -0.4527886793092748,
+      "chart_y": 0.04176694420880505,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.055489913646528,
+      "chart_x": -0.5801350510126945,
+      "chart_y": -0.32862510537238965,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.2426469599300694,
+      "chart_x": 0.8847507775306435,
+      "chart_y": -0.19229666975680887,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.202002128136985,
+      "chart_x": 0.6973804847787609,
+      "chart_y": -0.1341172950102816,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.342201955665589,
+      "chart_x": 0.20311396948300892,
+      "chart_y": -0.7655443523438934,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.355573052260684,
+      "chart_x": -0.11249741580393406,
+      "chart_y": 0.1543793183892285,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.17139633210133,
+      "chart_x": -0.7220055748032659,
+      "chart_y": 0.36920418209921135,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.326954746003903,
+      "chart_x": -0.6492541674155996,
+      "chart_y": 0.4593099022529945,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.335488673497343,
+      "chart_x": 0.6146580272706096,
+      "chart_y": 0.16568230027825886,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.180215961884647,
+      "chart_x": -0.638066069013473,
+      "chart_y": 0.32732729440364233,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.6606564787051235,
+      "chart_x": -0.8664128178290539,
+      "chart_y": 0.13313475070009897,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.3459134186083643,
+      "chart_x": -0.05417013862599672,
+      "chart_y": -0.32290882185538106,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.34457473492637,
+      "chart_x": 0.34949108032085907,
+      "chart_y": 0.19086674617930197,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.35260165954504,
+      "chart_x": -0.30493220526669956,
+      "chart_y": -0.32631588858363725,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.8037790218682273,
+      "chart_x": -0.4097021430051382,
+      "chart_y": -0.3030798509431694,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.68015428037224,
+      "chart_x": -0.1512783296758966,
+      "chart_y": 0.8525798718658607,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.3656767373119774,
+      "chart_x": -0.5903860467841314,
+      "chart_y": -0.6413313432504492,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.612524460235149,
+      "chart_x": -0.3633333318429172,
+      "chart_y": -0.24071126925715494,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.72360529542704,
+      "chart_x": 0.08049674686178679,
+      "chart_y": 0.8384806950305772,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.114699958145755,
+      "chart_x": 0.21986405677633675,
+      "chart_y": 0.8925955934322588,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.8429501675505984,
+      "chart_x": -0.0027517624134613507,
+      "chart_y": 0.09148334536845341,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.3614006481064362,
+      "chart_x": -0.37615797705600296,
+      "chart_y": -0.3834777536923097,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.996070151396795,
+      "chart_x": -0.6857501195759403,
+      "chart_y": -0.5211449661474701,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.7678561344321615,
+      "chart_x": -0.2878686961749762,
+      "chart_y": -0.7739120336616063,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.065842170789771,
+      "chart_x": -0.6339882710647107,
+      "chart_y": 0.3029661693352711,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.145676106570572,
+      "chart_x": -0.5513533474136827,
+      "chart_y": 0.7176006525136261,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.367091064415497,
+      "chart_x": -0.5711559467987966,
+      "chart_y": 0.4098472889211588,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.497522719980941,
+      "chart_x": 0.07077294816307772,
+      "chart_y": -0.04522186774196995,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.344351471077399,
+      "chart_x": 0.04974298198481343,
+      "chart_y": 0.46931861369687816,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.7610898787244507,
+      "chart_x": 0.5363318815985897,
+      "chart_y": 0.3371521321346263,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.8297929029099924,
+      "chart_x": 0.3156419293933006,
+      "chart_y": -0.2201254933139737,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.305917219492996,
+      "chart_x": 0.20424117348412113,
+      "chart_y": 0.08075183450146159,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.523077017782035,
+      "chart_x": 0.06027598504394908,
+      "chart_y": 0.5741301335656108,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.9506573130189078,
+      "chart_x": 0.6513313188932767,
+      "chart_y": 0.18385582919757204,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.243466757415431,
+      "chart_x": -0.5185901278326713,
+      "chart_y": 0.16062184931472803,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.4319671886445837,
+      "chart_x": 0.2649161189743031,
+      "chart_y": -0.177172748880696,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.885617688727865,
+      "chart_x": -0.6062178560137191,
+      "chart_y": -0.5731372432274003,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.5224283717855975,
+      "chart_x": 0.31275114479748617,
+      "chart_y": 0.7559822387436186,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.9065129681897792,
+      "chart_x": 0.8884952858132056,
+      "chart_y": -0.11399375855313086,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.531383935990761,
+      "chart_x": -0.3053632216092781,
+      "chart_y": -0.477204762620018,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.0586319337197474,
+      "chart_x": -0.13459844395234224,
+      "chart_y": 0.021513169554903844,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.218886922814534,
+      "chart_x": -0.1655510468767511,
+      "chart_y": -0.6287171742704949,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.561629322321944,
+      "chart_x": -0.12681673456037765,
+      "chart_y": 0.7785974789463678,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.144729826934411,
+      "chart_x": -0.2753569240594654,
+      "chart_y": -0.10978184026596376,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.689823241058282,
+      "chart_x": 0.18972703438476118,
+      "chart_y": -0.6193934169776972,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.1748381364931326,
+      "chart_x": -0.036828122419889905,
+      "chart_y": 0.5866077157918388,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.2984141270265255,
+      "chart_x": -0.04652895880876407,
+      "chart_y": 0.772028614144308,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.5851255606833092,
+      "chart_x": -0.1123971149984824,
+      "chart_y": -0.16616198403128205,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.1758039981073805,
+      "chart_x": -0.4316696375553613,
+      "chart_y": -0.002779487760306874,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.775510287646971,
+      "chart_x": 0.6254704864446509,
+      "chart_y": 0.2046587307781307,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.7396744212596316,
+      "chart_x": 0.47993798482974226,
+      "chart_y": 0.8061487208806276,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.193609485812402,
+      "chart_x": 0.6921379024853821,
+      "chart_y": 0.46510580570690174,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.516237620976923,
+      "chart_x": -0.26471804080411576,
+      "chart_y": -0.8635324905682574,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.959457747055658,
+      "chart_x": 0.6906489829885601,
+      "chart_y": 0.48766679111619604,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.206866351305893,
+      "chart_x": -0.3070205448830541,
+      "chart_y": 0.7112778354066763,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.149771398605592,
+      "chart_x": -0.28811620573381524,
+      "chart_y": -0.34274189292185536,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.931797728801962,
+      "chart_x": 0.7803808645090614,
+      "chart_y": 0.06265280886036576,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.7158399669371533,
+      "chart_x": -0.5566787380338674,
+      "chart_y": -0.0182505027758876,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.9832632660472482,
+      "chart_x": -0.188399346608729,
+      "chart_y": 0.5014379419079823,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.540399517648958,
+      "chart_x": 0.48988155959730895,
+      "chart_y": -0.15620116963899003,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.002209206370912,
+      "chart_x": -0.6988518578705101,
+      "chart_y": 0.35778189372198804,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.32642471888104,
+      "chart_x": -0.7738589449600205,
+      "chart_y": 0.556721416660562,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.725684509751508,
+      "chart_x": -0.05479230135115621,
+      "chart_y": 0.1756223813827298,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.0740168301142807,
+      "chart_x": -0.273180699964854,
+      "chart_y": 0.7950011211592525,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.5743487984857656,
+      "chart_x": 0.6315905523688641,
+      "chart_y": 0.3039365325750481,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.0367348365112727,
+      "chart_x": 0.7884203566195944,
+      "chart_y": -0.2973030437891447,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.0169419904772456,
+      "chart_x": 0.8571840098634516,
+      "chart_y": 0.07828766231320464,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.972021743877398,
+      "chart_x": -0.5654143603007741,
+      "chart_y": 0.29463734523319385,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.4598964160569072,
+      "chart_x": 0.1307512428651087,
+      "chart_y": -0.9455614736430002,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.6664839986640474,
+      "chart_x": -0.4788990381841969,
+      "chart_y": -0.6630986992949889,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.3719229621345206,
+      "chart_x": 0.5328293063923553,
+      "chart_y": 0.6570548862001258,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.1615360076760766,
+      "chart_x": -0.4799728465271494,
+      "chart_y": -0.4151302793093528,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.707101532180485,
+      "chart_x": 0.36703334102662327,
+      "chart_y": -0.11887896930157481,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.263420387300399,
+      "chart_x": 0.14100900725300236,
+      "chart_y": 0.0930917731458409,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.134579175810296,
+      "chart_x": 0.0980287235571474,
+      "chart_y": -0.07505117449971699,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.362942659850652,
+      "chart_x": 0.44843441223891006,
+      "chart_y": -0.5357032789226177,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.9663981846066663,
+      "chart_x": -0.5146943307846512,
+      "chart_y": 0.6222045318709072,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.8041020695190424,
+      "chart_x": 0.4977484170907425,
+      "chart_y": -0.5194793609839554,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.1981346679608014,
+      "chart_x": -0.8339820974201169,
+      "chart_y": -0.23068554188614468,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.345330329552847,
+      "chart_x": -0.2147999283938019,
+      "chart_y": -0.7960582768795593,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.746735458981083,
+      "chart_x": -0.6632138935640657,
+      "chart_y": 0.5596990620748331,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.039867938036187,
+      "chart_x": 0.1073907754202339,
+      "chart_y": 0.09045470642349311,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.2802775927196643,
+      "chart_x": -0.42398578182839325,
+      "chart_y": -0.29174646757465733,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.118121305493259,
+      "chart_x": -0.23090041894769556,
+      "chart_y": -0.3422260012158497,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.533319830980822,
+      "chart_x": 0.34005940785606437,
+      "chart_y": 0.5078860901554307,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.351436586366941,
+      "chart_x": 0.6874090812415895,
+      "chart_y": -0.6585927112614816,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.932532203581347,
+      "chart_x": -0.3176849225749091,
+      "chart_y": 0.6782648906579881,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.0948110337376815,
+      "chart_x": -0.1972060981646302,
+      "chart_y": -0.7357626630110542,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.148427226924913,
+      "chart_x": -0.5090861714182492,
+      "chart_y": -0.05951687286393856,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.754195006015744,
+      "chart_x": 0.1981919962655469,
+      "chart_y": 0.7193736989123768,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.089641233092846,
+      "chart_x": 0.7423350654466407,
+      "chart_y": -0.07582747291892135,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.2929886399532666,
+      "chart_x": -0.3897526061144808,
+      "chart_y": -0.6826137036478535,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.05896707929248,
+      "chart_x": -0.054221511535102324,
+      "chart_y": 0.5003311963983257,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.3152263895298173,
+      "chart_x": -0.36474795940457255,
+      "chart_y": -0.06142143173988327,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.141331642511816,
+      "chart_x": -0.8866845207522167,
+      "chart_y": -0.3141438790758147,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.712993200986168,
+      "chart_x": -0.7173527410710917,
+      "chart_y": -0.471352337482554,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.477205019961956,
+      "chart_x": -0.5766211023932843,
+      "chart_y": 0.6986549071387996,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.7238793665517007,
+      "chart_x": -0.5659237942660749,
+      "chart_y": 0.411779505710601,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.2170471851431195,
+      "chart_x": 0.9387765964379345,
+      "chart_y": -0.2512870566183869,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.180741108638201,
+      "chart_x": -0.26939875625024895,
+      "chart_y": 0.11733834713900183,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.477479507162154,
+      "chart_x": 0.789770908487277,
+      "chart_y": -0.31992818989965316,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.56815104109674,
+      "chart_x": -0.15282749382650337,
+      "chart_y": -0.06558205433114392,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.6985370454630946,
+      "chart_x": 0.6186159259708282,
+      "chart_y": -0.5076055417812046,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.0515608712779114,
+      "chart_x": 0.07132897241368076,
+      "chart_y": 0.806678691619454,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.7516502635611073,
+      "chart_x": 0.1127338565912478,
+      "chart_y": -0.5482670545255459,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.9237997889077896,
+      "chart_x": 0.2032661191421465,
+      "chart_y": -0.11933295243815784,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.260903817704592,
+      "chart_x": -0.07121576846421494,
+      "chart_y": 0.6922047101283888,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.377613535149809,
+      "chart_x": 0.02131735393586179,
+      "chart_y": -0.004153088072785334,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.094711031127226,
+      "chart_x": -0.12110073787065086,
+      "chart_y": -0.9654087126417685,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.784287282808778,
+      "chart_x": 0.44504299830657396,
+      "chart_y": -0.01970483373539415,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.8526510926989097,
+      "chart_x": -0.8182475867428664,
+      "chart_y": -0.24475905541522847,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.298633784707132,
+      "chart_x": -0.19799495176027876,
+      "chart_y": 0.48544586894676783,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.5908237551629485,
+      "chart_x": 0.7420071302672884,
+      "chart_y": 0.051635737805911415,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.0802317740720735,
+      "chart_x": 0.22789078325345086,
+      "chart_y": -0.44351177787062646,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.422068754747749,
+      "chart_x": -0.7142399158849297,
+      "chart_y": -0.28107356543332124,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.194940801947732,
+      "chart_x": -0.5961484585124999,
+      "chart_y": 0.06022544900814748,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.263340883572698,
+      "chart_x": 0.41655366404590494,
+      "chart_y": -0.4048945115427318,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.820604708446092,
+      "chart_x": -0.18814485687326998,
+      "chart_y": -0.40776461948051246,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.209198373126772,
+      "chart_x": -0.5889902729072468,
+      "chart_y": 0.569014955959713,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.4319549187476803,
+      "chart_x": -0.2691542449983874,
+      "chart_y": -0.5147327256932792,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.8491882150827257,
+      "chart_x": -0.033410623772977155,
+      "chart_y": 0.45249301005323356,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.572308464232567,
+      "chart_x": 0.10585732351906525,
+      "chart_y": 0.3246986012786094,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.539683668524858,
+      "chart_x": 0.6347174182020587,
+      "chart_y": -0.5758093731212763,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.4896842113267077,
+      "chart_x": -0.3670902769411641,
+      "chart_y": -0.7379951582255332,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.9943622057430725,
+      "chart_x": -0.2745608945704835,
+      "chart_y": 0.9305120173252244,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.47195960182309,
+      "chart_x": 0.26946924090146407,
+      "chart_y": -0.24963471379971686,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.956333934558735,
+      "chart_x": 0.8980481440767301,
+      "chart_y": 0.1149423205009618,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.4549897416837805,
+      "chart_x": 0.1869162261236033,
+      "chart_y": -0.16614918525446273,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.7906851103960433,
+      "chart_x": -0.5337723596801726,
+      "chart_y": 0.009819491594233697,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.389956813198454,
+      "chart_x": -0.9197794857033301,
+      "chart_y": -0.08646582918077746,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.8154281067804723,
+      "chart_x": -0.18048939171581502,
+      "chart_y": 0.002939099261942581,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.916307127773922,
+      "chart_x": -0.3146313035666204,
+      "chart_y": -0.11964608799292785,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.5564585605445123,
+      "chart_x": -0.5510947140995,
+      "chart_y": -0.10897071014017941,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.8135304551879985,
+      "chart_x": -0.6022784563263857,
+      "chart_y": 0.0783953794467298,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.4603297408188314,
+      "chart_x": -0.06067791252423877,
+      "chart_y": 0.8531295372368042,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.9929439637577913,
+      "chart_x": -0.6411091480838158,
+      "chart_y": 0.5300204458797868,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.04445642815916,
+      "chart_x": 0.20437466624086284,
+      "chart_y": 0.6926480408358566,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.1490380829563147,
+      "chart_x": 0.3033537078562593,
+      "chart_y": -0.4478621344463037,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.2669113854727643,
+      "chart_x": 0.3414584633683732,
+      "chart_y": 0.43442754778476117,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.558371377549287,
+      "chart_x": 0.3374930537545865,
+      "chart_y": -0.8933881445980341,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.0243330147093,
+      "chart_x": 0.5348495596216507,
+      "chart_y": -0.18014791049127335,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.590027092739338,
+      "chart_x": -0.4292767654425963,
+      "chart_y": -0.13166152910300197,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.632875319729573,
+      "chart_x": 0.6732477221361736,
+      "chart_y": -0.6417628488325015,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.007531694840151,
+      "chart_x": -0.5874196327289108,
+      "chart_y": 0.6518819665012917,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.8305123881431635,
+      "chart_x": 0.13763806120414324,
+      "chart_y": 0.9381441659364953,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.471308788336729,
+      "chart_x": 0.1701031052129489,
+      "chart_y": 0.054719618755798595,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.2817839953611787,
+      "chart_x": 0.1781758099894682,
+      "chart_y": -0.856616219768206,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.310025060235206,
+      "chart_x": -0.8103641137358165,
+      "chart_y": -0.2793986698190339,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.5009262579791383,
+      "chart_x": -0.6885085530722262,
+      "chart_y": -0.5340588776064124,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.104290065551445,
+      "chart_x": 0.16765615841583978,
+      "chart_y": -0.044083255449991886,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.178651051046335,
+      "chart_x": 0.39207733093911856,
+      "chart_y": -0.14822636532582512,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.5062728296118246,
+      "chart_x": 0.2916133947781574,
+      "chart_y": 0.2607010169834363,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.7839579647354107,
+      "chart_x": 0.42451961852484105,
+      "chart_y": 0.7110666102072055,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.34059651400128,
+      "chart_x": -0.06846321606072975,
+      "chart_y": 0.6669250348189124,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.4981730672859284,
+      "chart_x": 0.29746231625959957,
+      "chart_y": -0.8712882565754541,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.228157089933329,
+      "chart_x": -0.28592066822436296,
+      "chart_y": 0.3727159802700785,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.4254237133421888,
+      "chart_x": 0.09235251519220557,
+      "chart_y": -0.3113128992457288,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.1493048907318215,
+      "chart_x": 0.6113993544683265,
+      "chart_y": 0.09569379090291183,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.8042914993158563,
+      "chart_x": 0.4446016630347195,
+      "chart_y": -0.11907392801800938,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.0489799228032277,
+      "chart_x": -0.6338221558438346,
+      "chart_y": -0.16658843206088175,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.551364333164725,
+      "chart_x": 0.04900430167147976,
+      "chart_y": -0.6194311228861877,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.615741333595839,
+      "chart_x": 0.08869845687083364,
+      "chart_y": 0.5419674241334305,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.208662303185473,
+      "chart_x": 0.0006308087993852787,
+      "chart_y": -0.4187339852134032,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.9873376528630757,
+      "chart_x": -0.8250253751142423,
+      "chart_y": -0.2068394021774197,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.424574520910088,
+      "chart_x": -0.19819582902092198,
+      "chart_y": 0.2140319714646083,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.17874769198662,
+      "chart_x": -0.5044587122297293,
+      "chart_y": 0.00216289482883526,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.0113643843972957,
+      "chart_x": 0.29263286581845604,
+      "chart_y": -0.9057029949676664,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.634823606671551,
+      "chart_x": 0.7815009005062066,
+      "chart_y": 0.42100877499779943,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.1025161546777253,
+      "chart_x": -0.5423921697083985,
+      "chart_y": 0.2401594769462903,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.3688123359322875,
+      "chart_x": -0.6488942109870294,
+      "chart_y": -0.45795950523966866,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.9997950984312443,
+      "chart_x": -0.9606349939523201,
+      "chart_y": -0.14566206440448431,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.9114270405408442,
+      "chart_x": 0.20503764569348878,
+      "chart_y": -0.7901885321310057,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.8433215854127316,
+      "chart_x": 0.12260084736996563,
+      "chart_y": -0.9571029903298767,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.056954838274908,
+      "chart_x": -0.2927425527222206,
+      "chart_y": -0.15788760659642181,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.412311024624738,
+      "chart_x": 0.10590574572380126,
+      "chart_y": 0.4707027926152625,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.5536909074916183,
+      "chart_x": 0.21992491747761886,
+      "chart_y": 0.5868070177069143,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.4392777656434435,
+      "chart_x": -0.2803476021480801,
+      "chart_y": -0.8872517707739899,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.247974035213132,
+      "chart_x": -0.4969547600259436,
+      "chart_y": -0.5109391683033476,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.3489724162415104,
+      "chart_x": -0.28971041659115937,
+      "chart_y": -0.7484583591006748,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.8546997999642443,
+      "chart_x": 0.2729422189332694,
+      "chart_y": 0.8658179062934253,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.8017159678964156,
+      "chart_x": 0.40288044171501347,
+      "chart_y": 0.3780196737054527,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.5348411984819075,
+      "chart_x": 0.12901123242203222,
+      "chart_y": -0.06698138070974864,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.4965746496705368,
+      "chart_x": -0.2921020264098497,
+      "chart_y": -0.10140894370685821,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.6328969636968456,
+      "chart_x": 0.6989094186107419,
+      "chart_y": -0.5876149380689129,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.8005086162350272,
+      "chart_x": 0.4057523728560362,
+      "chart_y": 0.884696979900153,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.445739438974049,
+      "chart_x": 0.16883590121218797,
+      "chart_y": -0.17895965067311442,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.3842113935900437,
+      "chart_x": -0.47985987867946206,
+      "chart_y": 0.6480663221265844,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.1468611716821675,
+      "chart_x": -0.3829399677528819,
+      "chart_y": -0.6121847509706532,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.6084117582869175,
+      "chart_x": 0.273719408073341,
+      "chart_y": -0.6174858665008248,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.8665066286001095,
+      "chart_x": 0.6622837818383139,
+      "chart_y": 0.23445959646426576,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.005687984146581,
+      "chart_x": -0.5324606271051633,
+      "chart_y": 0.6254111180931325,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.6048390232468948,
+      "chart_x": 0.7604545552900881,
+      "chart_y": 0.014442761362531592,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.203685251822426,
+      "chart_x": -0.43377620705742964,
+      "chart_y": -0.3691352073050321,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.053412338408085,
+      "chart_x": 0.6313008522260785,
+      "chart_y": -0.025246008720935745,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.158115066477167,
+      "chart_x": -0.34146873436677,
+      "chart_y": -0.634242624186688,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.986355178741447,
+      "chart_x": 0.20804614097639038,
+      "chart_y": 0.3452523837045252,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.8754314161389005,
+      "chart_x": -0.0014130625211137718,
+      "chart_y": 0.9108713956361529,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.357263730590967,
+      "chart_x": 0.0005706608641429006,
+      "chart_y": 0.2085151246714659,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.789234965903273,
+      "chart_x": 0.8088916057293843,
+      "chart_y": 0.04863886163161111,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.8165491743640394,
+      "chart_x": 0.3112219804148258,
+      "chart_y": 0.34067989544235205,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.316462193114519,
+      "chart_x": 0.6764867397447486,
+      "chart_y": -0.20070080848616934,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.3993656043718086,
+      "chart_x": 0.49085722850679,
+      "chart_y": -0.8400035484595718,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.119976017573967,
+      "chart_x": -0.21766083193622549,
+      "chart_y": 0.7197435408615046,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.29093848807948,
+      "chart_x": -0.16221816283441445,
+      "chart_y": 0.18502594323160243,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.3859927883110474,
+      "chart_x": -0.23726999856607345,
+      "chart_y": -0.8021148795137021,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.8033708916921807,
+      "chart_x": -0.3806500135758499,
+      "chart_y": 0.7007223818232837,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.5978676331276045,
+      "chart_x": -0.6617691607709801,
+      "chart_y": -0.3067929634423621,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.0622274780160845,
+      "chart_x": 0.5606628547549164,
+      "chart_y": 0.7617830992015088,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.5850039425655833,
+      "chart_x": -0.09384264639568575,
+      "chart_y": -0.2746215145840137,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.192820742355927,
+      "chart_x": -0.5601908646138822,
+      "chart_y": -0.5348591273000175,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.477638428721159,
+      "chart_x": 0.08938245894580907,
+      "chart_y": 0.8539739435998749,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.755282342947792,
+      "chart_x": 0.3174994818019513,
+      "chart_y": -0.5593074999307279,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.589633748378138,
+      "chart_x": -0.015742075169508155,
+      "chart_y": -0.1490067178671299,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.097350397659995,
+      "chart_x": -0.3300354167747787,
+      "chart_y": 0.5687451853402445,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.4815631497349933,
+      "chart_x": -0.02569682769491859,
+      "chart_y": 0.1037685069857353,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.724930798317361,
+      "chart_x": 0.8690374199597766,
+      "chart_y": -0.0683173484567262,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.756984642387006,
+      "chart_x": -0.6696331571463306,
+      "chart_y": 0.45251773604459217,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.4861403275884206,
+      "chart_x": -0.4700744847246056,
+      "chart_y": 0.4515598060276521,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.7283178345447254,
+      "chart_x": -0.585225722122736,
+      "chart_y": 0.2987560869294396,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.3152032954578248,
+      "chart_x": 0.35474191474519945,
+      "chart_y": -0.7795614213774824,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.754043582246744,
+      "chart_x": 0.4731713967321197,
+      "chart_y": -0.7444839132174222,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 3.6671588958344197,
+      "chart_x": 0.7503984709673076,
+      "chart_y": 0.43028404162935,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 4.143570018431188,
+      "chart_x": -0.06202413905592835,
+      "chart_y": 0.9635367399413176,
+      "is_dedicated": false
+    },
+    {
+      "magnitude": 2.4585620305912617,
+      "chart_x": 0.44526474083176637,
+      "chart_y": -0.8211975134293031,
+      "is_dedicated": false
+    }
+  ]
+}
