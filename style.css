@@ -979,3 +979,288 @@ h2 {
     transition-duration: 0.25s;
   }
 }
+
+/* ============================================
+   MOBILE LAYOUT & POLISH (<= 768px)
+   ============================================ */
+@media (max-width: 768px) {
+  .chapter {
+    align-items: stretch;
+    justify-content: flex-start;
+    flex-direction: column;
+    overflow-y: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding: 0 14px 40px;
+  }
+
+  .chapter::-webkit-scrollbar {
+    display: none;
+  }
+
+  #ch1,
+  #ch6 {
+    align-items: center;
+    padding: 68px 14px 36px;
+  }
+
+  #ch1 .center-card,
+  #ch6 .finale-card {
+    margin: auto 0;
+  }
+
+  /* Top pagination dots: compact centered pill */
+  #chapter-nav {
+    top: 10px;
+    left: 50%;
+    bottom: auto;
+    transform: translateX(-50%);
+    flex-direction: row;
+    padding: 7px 13px;
+    gap: 12px;
+    z-index: 30;
+  }
+
+  /* Keep full-viewport canvas aspect ratio intact while framing constellations in top sky window */
+  #ch2 .sky-canvas,
+  #ch3 .sky-canvas {
+    position: fixed;
+    top: -15vh;
+    left: 0;
+    z-index: 1;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 68%, transparent 96%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 68%, transparent 96%);
+  }
+
+  #ch4 .sky-canvas {
+    position: fixed;
+    top: -22vh;
+    left: 0;
+    z-index: 1;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 72%, transparent 98%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 72%, transparent 98%);
+  }
+
+  #ch5 .sky-canvas {
+    position: fixed;
+    top: -8vh;
+    left: 0;
+    z-index: 1;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 78%, transparent 99%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 78%, transparent 99%);
+  }
+
+  .finale-canvas {
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+  }
+
+  #zoom-overlay {
+    position: fixed;
+    inset: 0;
+  }
+
+  /* Map controls & Chapter 4 Moon medallion scroll naturally with the chapter above cards */
+  .map-controls {
+    position: absolute;
+    top: 48px;
+    right: 12px;
+    z-index: 22;
+    padding: 4px 7px;
+    gap: 5px;
+  }
+
+  .map-btn {
+    width: 26px;
+    height: 26px;
+    font-size: 0.85rem;
+  }
+
+  .map-hint {
+    display: none;
+  }
+
+  .moon-medallion {
+    position: absolute;
+    top: 48px;
+    left: 12px;
+    z-index: 22;
+    max-width: calc(100vw - 134px);
+    padding: 4px 8px 4px 6px;
+    gap: 6px;
+  }
+
+  #moon-inset-canvas {
+    width: 28px;
+    height: 28px;
+  }
+
+  .moon-medallion-title {
+    font-size: 0.56rem;
+    line-height: 1.2;
+  }
+
+  .moon-medallion-sub {
+    display: none;
+  }
+
+  .btn-tiny {
+    padding: 4px 8px;
+    font-size: 0.58rem;
+  }
+
+  /* Guarantee unobstructed interactive sky height (min 250px / 38vh) above cards */
+  .side-card {
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    z-index: 5;
+    width: 100%;
+    max-width: 100%;
+    max-height: none;
+    overflow: visible;
+    margin-top: max(250px, 38vh);
+    margin-bottom: 8px;
+    padding: 1.25rem 1.15rem;
+    border-radius: 16px;
+  }
+
+  #ch4 .side-card {
+    margin-top: max(260px, 41vh);
+  }
+
+  #star-card {
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    z-index: 20;
+    width: 100%;
+    max-width: 100%;
+    max-height: none;
+    overflow: visible;
+    margin: max(260px, 40vh) auto 8px;
+    padding: 1.3rem 1.15rem;
+    transform: translateY(16px);
+  }
+
+  #star-card.visible {
+    transform: translateY(0);
+  }
+
+  .glass-card,
+  .finale-card {
+    padding: 1.3rem 1.15rem;
+    max-width: 100%;
+    border-radius: 16px;
+  }
+
+  /* Compact mobile typography scaling */
+  h1 {
+    font-size: 1.65rem;
+    letter-spacing: 2px;
+  }
+
+  h2,
+  .finale-heading {
+    font-size: 1.2rem;
+    letter-spacing: 1.5px;
+    margin-bottom: 4px;
+  }
+
+  .chapter-label {
+    font-size: 0.62rem;
+    letter-spacing: 2.6px;
+    margin-bottom: 8px;
+  }
+
+  .date {
+    font-size: 0.78rem;
+    margin-bottom: 10px;
+  }
+
+  .body-text,
+  .finale-message {
+    font-size: 0.96rem;
+    line-height: 1.5;
+    margin-bottom: 12px;
+  }
+
+  .constellation-tabs {
+    gap: 5px;
+    margin-bottom: 8px;
+  }
+
+  .con-chip {
+    font-size: 0.6rem;
+    padding: 4px 9px;
+  }
+
+  .lore-box {
+    padding: 8px 10px;
+    margin-bottom: 12px;
+  }
+
+  .lore-title {
+    font-size: 0.72rem;
+    letter-spacing: 1.2px;
+  }
+
+  .lore-meaning {
+    font-size: 0.88rem;
+    line-height: 1.44;
+  }
+
+  .astro-data {
+    font-size: 0.68rem;
+    margin-bottom: 14px;
+  }
+
+  .btn-gold {
+    padding: 10px 22px;
+    font-size: 0.7rem;
+    letter-spacing: 2.2px;
+  }
+
+  .star-name {
+    font-size: 1.38rem;
+    letter-spacing: 6px;
+  }
+
+  .dedication p {
+    font-size: 0.92rem;
+    line-height: 1.48;
+  }
+
+  .data-row {
+    flex-direction: row;
+    padding: 5px 0;
+  }
+
+  .data-label {
+    font-size: 0.64rem;
+  }
+
+  .data-value {
+    font-size: 0.76rem;
+  }
+
+  #journey-hud {
+    position: fixed;
+    bottom: 24px;
+    font-size: 0.64rem;
+    padding: 6px 14px;
+    letter-spacing: 1.6px;
+  }
+}
+
+@media (max-width: 768px) and (max-height: 500px) {
+  .side-card,
+  #star-card {
+    margin-top: max(185px, 42vh);
+  }
+}
